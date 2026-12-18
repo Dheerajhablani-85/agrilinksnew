@@ -217,11 +217,11 @@ const Privacy = () => {
  
           <div className="sidebar-contact-box">
             <div className="scb-title">Need Help?</div>
-            <a className="scb-item" href="mailto:hello@agrilinks.in">
+            <a className="scb-item" href="mailto:hello@agrilinksindia.com">
               <div className="scb-icon" style={{ background: "#edf7f0" }}>📧</div>
               <div>
                 <div className="scb-label">Email Us</div>
-                <div className="scb-val">hello@agrilinks.in</div>
+                <div className="scb-val">hello@agrilinksindia.com</div>
               </div>
             </a>
             <a className="scb-item" href="tel:07314000085">
@@ -273,9 +273,9 @@ const Privacy = () => {
               <p>Our team is happy to clarify any aspect of this policy or your data rights.</p>
             </div>
             <div className="pp-contact-links">
-              <a className="pp-contact-btn" href="mailto:hello@agrilinks.in">
+              <a className="pp-contact-btn" href="mailto:hello@agrilinksindia.com">
                 <span className="pp-contact-btn-icon">📧</span>
-                hello@agrilinks.in
+                 hello@agrilinksindia.com
               </a>
               <a className="pp-contact-btn" href="tel:07314000085">
                 <span className="pp-contact-btn-icon">📞</span>

@@ -5,7 +5,7 @@ import image2 from '../assets/images/spiceshome.jpg'
 import image3 from '../assets/images/dryfruitshome.jpg'
 import image4 from '../assets/images/TJ-Peanuts.jpg'
 import image5 from '../assets/images/Oilseedhome.webp'
-import gulfood from '../assets/images/sweeperipga.png'
+import gulfood from '../assets/images/gulfood.png'
 import apeda from "../assets/images/swiperapidi.png";
 import fssai from "../assets/images/swiperfrank.png";
 import ipga from "../assets/images/sweeperipga.png";

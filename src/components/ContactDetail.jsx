@@ -51,7 +51,7 @@ const ContactDetail = () => {
 
             <form
               onSubmit={handleSubmit}
-              action="https://formsubmit.co/hello@agrilinks.in"
+              action="https://formsubmit.co/ hello@agrilinksindia.com"
               method="POST"
             >
 
@@ -94,7 +94,7 @@ const ContactDetail = () => {
 
     <div className="cg-info-item">
       <strong>Email:</strong>
-      <span>hello@agrilinks.in</span>
+      <span> hello@agrilinksindia.com</span>
     </div>
 
     <div className="cg-info-item">
