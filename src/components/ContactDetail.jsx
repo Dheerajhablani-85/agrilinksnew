@@ -49,6 +49,7 @@ const ContactDetail = () => {
             <h3>Send a Message</h3>
             <p>Feel free to contact us anytime. We'll get back to you as soon as we can!</p>
 
+
             <form
               onSubmit={handleSubmit}
               action="https://formsubmit.co/hello@agrilinksindia.com"
