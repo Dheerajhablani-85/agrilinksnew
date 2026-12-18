@@ -9,8 +9,8 @@ import gulfood from '../assets/images/gulfood.png'
 import apeda from "../assets/images/swiperapidi.png";
 import fssai from "../assets/images/swiperfrank.png";
 import ipga from "../assets/images/sweeperipga.png";
+import kcta from '../assets/images/kcta.jpeg'
 import gpc from "../assets/images/swipergpc.png";
-
 import { Link } from 'react-router-dom';
 const cards = [
   {
@@ -60,6 +60,7 @@ const logos = [
   { name: "APEDA", img: apeda },
   { name: "FSSAI", img: fssai },
   { name: "IPGA", img: ipga },
+  { name: "KCTA", img: kcta },
   { name: "GPC", img: gpc },
     { name: "Gulfood", img: gulfood},
   { name: "APEDA", img: apeda },

@@ -51,7 +51,7 @@ const ContactDetail = () => {
 
             <form
               onSubmit={handleSubmit}
-              action="https://formsubmit.co/ hello@agrilinksindia.com"
+              action="https://formsubmit.co/hello@agrilinksindia.com"
               method="POST"
             >
 
